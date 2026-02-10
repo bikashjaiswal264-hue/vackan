@@ -1,0 +1,15 @@
+{
+  "name": "learing-backend",
+  "version": "1.0.0",
+  "description": "i am bikash",
+  "license": "ISC",
+  "author": "bikash",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mongoose": "^9.2.0"
+  }
+}
